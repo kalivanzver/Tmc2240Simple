@@ -1,0 +1,13 @@
+{
+  "name": "Tmc2240Simple",
+  "version": "1.0.0",
+  "description": "Arduino SPI and STEP/DIR control for up to three TMC2240 motors with coordinated motion and StallGuard4 homing.",
+  "keywords": [
+    "tmc2240",
+    "stepper",
+    "stepdir",
+    "motion"
+  ],
+  "frameworks": "arduino",
+  "platforms": "*"
+}
